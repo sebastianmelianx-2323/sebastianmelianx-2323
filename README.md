@@ -12,7 +12,7 @@ Me interesa el desarrollo de software y el trabajo con datos: pipelines ETL, mod
 
 | Proyecto | Qué hace | Stack | Links |
 |---|---|---|---|
-| 🔧 **API de reservas · Full stack** | API REST con reglas de negocio, JWT y panel con agenda, calendario y estadísticas | FastAPI · PostgreSQL · Docker | [Proyecto](https://github.com/sebastianmelianx-2323/reservas-api#readme) · [Código](https://github.com/sebastianmelianx-2323/reservas-api/tree/main/app) |
+| 🔧 **API de reservas · Full stack** | API REST con reglas de negocio, JWT y panel con agenda, calendario y estadísticas | FastAPI · PostgreSQL · Docker | [Demo](https://reservas-api-htr9.onrender.com/docs) · [Código](https://github.com/sebastianmelianx-2323/reservas-api) |
 | 📊 **Pipeline ETL de ventas** | Limpia datos de 3 fuentes, los carga en un modelo estrella y genera un reporte con SQL avanzado | Python · SQL · SQLite | [Reporte](https://sebastianmelianx-2323.github.io/etl-ventas-sql/) · [Código](https://github.com/sebastianmelianx-2323/etl-ventas-sql) |
 | 🌱 **Clima agrícola** | Pronóstico en tiempo real con riesgo de helada, balance hídrico y días aptos para aplicar | Nuxt 3 · TypeScript · API REST | [Demo](https://sebastianmelianx-2323.github.io/clima-agricola/) · [Código](https://github.com/sebastianmelianx-2323/clima-agricola) |
 | 🚵 **Dashboard de rendimiento MTB** | KPIs, gráficos, filtros, tabla ordenable y exportación a CSV | JavaScript · Chart.js | [Demo](https://sebastianmelianx-2323.github.io/dashboard-rendimiento/) · [Código](https://github.com/sebastianmelianx-2323/dashboard-rendimiento) |
